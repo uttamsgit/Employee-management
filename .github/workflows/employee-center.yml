@@ -95,7 +95,7 @@ jobs:
           docker build -t employee-center-frontend:${{ github.sha }} ./frontend
 
       - name: Install Trivy
-        uses: aquasecurity/setup-trivy@v0.61.1
+        uses: aquasecurity/setup-trivy@v0.3.1
 
       - name: Scan backend image
         run: |
